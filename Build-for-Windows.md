@@ -34,4 +34,4 @@ Executables will be generated in `$HOME/shadowvpn-build`.
 
 [For 32-bit Windows]:   http://build.openvpn.net/downloads/releases/tap-windows-9.9.2_3.exe
 [For 64-bit Windows]:   http://build.openvpn.net/downloads/releases/tap-windows-9.21.0.exe
-[release]:              https://github.com/clowwindy/ShadowVPN/releases
+[release]:              https://github.com/proxysh/ShadowVPN/releases
