@@ -7,7 +7,7 @@ ShadowVPN 是一个基于 libsodium 的高速、安全的 VPN。特别为低端�
 
 更多详情见[这里][Compare]。
 
-[基本原理简介](https://github.com/clowwindy/ShadowVPN/wiki/ShadowVPN-%E5%8E%9F%E7%90%86%E7%AE%80%E8%A6%81%E8%AF%B4%E6%98%8E)。
+[基本原理简介](https://github.com/proxysh/ShadowVPN/wiki/ShadowVPN-%E5%8E%9F%E7%90%86%E7%AE%80%E8%A6%81%E8%AF%B4%E6%98%8E)。
 
 目前处在完善阶段，仍有[许多需要做的][Issue Tracker]。如果你希望使用稳定的版本，可以过段时间再过来看看。
 
@@ -20,7 +20,7 @@ Linux:
 请确保 configure 时使用了 `--sysconfdir=/etc` 参数。
 
     sudo apt-get install build-essential automake libtool
-    git clone https://github.com/clowwindy/ShadowVPN.git
+    git clone https://github.com/proxysh/ShadowVPN.git
     git submodule update --init
     ./autogen.sh
     ./configure --enable-static --sysconfdir=/etc
@@ -33,7 +33,7 @@ OpenWRT:
 或者自行编译： 进入 [SDK] 根目录，然后：
 
     pushd package
-    git clone https://github.com/clowwindy/ShadowVPN.git
+    git clone https://github.com/proxysh/ShadowVPN.git
     popd
     make menuconfig # select Network/ShadowVPN
     make V=s
@@ -83,7 +83,7 @@ Wiki
 ----
 
 所有的文档可以在 wiki 中找到:
-https://github.com/clowwindy/ShadowVPN/wiki
+https://github.com/proxysh/ShadowVPN/wiki
 
 License
 -------
@@ -96,11 +96,11 @@ Bugs and Issues
 * [Mailing list]
 
 [Build Status]:         https://travis-ci.org/clowwindy/ShadowVPN.svg?branch=master
-[Compare]:              https://github.com/clowwindy/ShadowVPN/wiki/Compared-to-Shadowsocks-and-OpenVPN
-[ChinaDNS]:             https://github.com/clowwindy/ChinaDNS-C
-[下载预编译版]:    https://github.com/clowwindy/ShadowVPN/releases
-[Issue Tracker]:        https://github.com/clowwindy/ShadowVPN/issues?state=open
-[LuCI Configuration]:   https://github.com/clowwindy/ShadowVPN/wiki/Configure-Via-LuCI-on-OpenWRT
+[Compare]:              https://github.com/proxysh/ShadowVPN/wiki/Compared-to-Shadowsocks-and-OpenVPN
+[ChinaDNS]:             https://github.com/proxysh/ChinaDNS-C
+[下载预编译版]:    https://github.com/proxysh/ShadowVPN/releases
+[Issue Tracker]:        https://github.com/proxysh/ShadowVPN/issues?state=open
+[LuCI Configuration]:   https://github.com/proxysh/ShadowVPN/wiki/Configure-Via-LuCI-on-OpenWRT
 [Mailing list]:         http://groups.google.com/group/shadowsocks
 [SDK]:                  http://wiki.openwrt.org/doc/howto/obtain.firmware.sdk
 [Travis CI]:            https://travis-ci.org/clowwindy/ShadowVPN
