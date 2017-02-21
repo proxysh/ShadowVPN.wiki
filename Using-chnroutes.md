@@ -1,4 +1,4 @@
-1. Download [chnroutes script](https://github.com/clowwindy/ShadowVPN/blob/master/tools/chnroutes.sh).
+1. Download [chnroutes script](https://github.com/proxysh/ShadowVPN/blob/master/tools/chnroutes.sh).
 
 2. Save it to `/etc/shadowvpn/chnroutes.sh`. Then
 
