@@ -23,7 +23,7 @@ Then start ShadowVPN.
 
    If your wan is pppoe, you only need to specify the interface wan in the first rule. If your wan is static IP or DHCP, you also have to specify gateway IP.
 
-6. (Optional) Add [chnroutes script](https://github.com/clowwindy/ShadowVPN/blob/master/samples/chnroutes.sh).
+6. (Optional) Add [chnroutes script](https://github.com/proxysh/ShadowVPN/blob/master/samples/chnroutes.sh).
    Save it to `/etc/shadowvpn/chnroutes.sh`. Then
 
         chmod +x /etc/shadowvpn/chnroutes.sh
