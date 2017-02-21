@@ -17,7 +17,7 @@
 
         opkg install ip
 
-4. if scripts don't work, you can try to [configure via LuCI](https://github.com/clowwindy/ShadowVPN/wiki/Configure-Via-LuCI-on-OpenWRT)
+4. if scripts don't work, you can try to [configure via LuCI](https://github.com/proxysh/ShadowVPN/wiki/Configure-Via-LuCI-on-OpenWRT)
 
 5. general diagnose steps:
 
