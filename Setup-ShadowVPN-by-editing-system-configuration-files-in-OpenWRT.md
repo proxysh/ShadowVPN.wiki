@@ -1,4 +1,4 @@
-According to [Configure via LuCI on OpenWRT](https://github.com/clowwindy/ShadowVPN/wiki/Configure-via-LuCI-on-OpenWRT)
+According to [Configure via LuCI on OpenWRT](https://github.com/proxysh/ShadowVPN/wiki/Configure-via-LuCI-on-OpenWRT)
 ,You can also modify system config file to get ShadowVPN run in your OpenWRT(OpenWrt Barrier Breaker 14.07) box.
 
 ### 1 
@@ -64,7 +64,7 @@ config forwarding
 ```
 
 ### 5 
-(Optional) Add [chnroutes script](https://github.com/clowwindy/ShadowVPN/blob/master/samples/chnroutes.sh).
+(Optional) Add [chnroutes script](https://github.com/proxysh/ShadowVPN/blob/master/samples/chnroutes.sh).
    Save it to `/etc/shadowvpn/chnroutes.sh`. Then
 
         chmod +x /etc/shadowvpn/chnroutes.sh
